@@ -24,6 +24,7 @@ const page = await context.newPage();
 const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
 page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+page.on('response', (r) => r.status() >= 400 && errors.push(r.status() + ' ' + r.url()));
 await page.goto(BASE);
 await page.waitForSelector('.hero');
 const index = await page.evaluate(() => fetch('content/index.json').then((r) => r.json()));
