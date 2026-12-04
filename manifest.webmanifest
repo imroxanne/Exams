@@ -1,9 +1,14 @@
 {
-  "name": "Сад сессии",
-  "short_name": "Сад сессии",
+  "name": "Сессия: подготовка к экзаменам",
+  "short_name": "Сессия",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#FBF6F1",
   "theme_color": "#8E2C48",
-  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
 }
