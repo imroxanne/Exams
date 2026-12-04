@@ -44,7 +44,7 @@ node tests/flow.mjs    # решает задания «пальцем», про�
 ## Структура
 
 ```
-index.html              оболочка (иконки: apple-touch-icon.png, icon-192/512.png, favicon.svg, manifest.webmanifest)
+index.html              оболочка (иконки: apple-touch-icon.png, icon-192/512.png, favicon.png, manifest.webmanifest)
 assets/app.css          дизайн (палитра схем: бордо, пудровый, шалфей, горчичный)
 assets/js/main.js       страницы и роутер
 assets/js/store.js      прогресс, стадии цветов, серия, карточки, экспорт
