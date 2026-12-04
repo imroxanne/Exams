@@ -1,0 +1,9 @@
+{
+  "name": "Сад сессии",
+  "short_name": "Сад сессии",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FBF6F1",
+  "theme_color": "#8E2C48",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
